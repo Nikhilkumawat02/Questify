@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questify | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-container">
+
+        <div class="logo">🛡️</div>
+
+        <h1>Questify</h1>
+
+        <p class="subtitle">
+            Your adventure begins here.
+        </p>
+
+        <h2>Create Your Account</h2>
+
+        <form id="registerForm">
+
+            <label for="username">Username</label>
+            <input type="text" id="username"
+                   placeholder="Choose your username"
+                   required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password"
+                   placeholder="Minimum 8 characters"
+                   minlength="8" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm your password"
+                   required>
+
+            <button type="submit" class="primary-btn">
+                Begin Your Quest
+            </button>
+
+            <p id="message" role="status"></p>
+
+        </form>
+
+        <p class="auth-link">
+            Already an adventurer?
+            <a href="index.html">Login</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

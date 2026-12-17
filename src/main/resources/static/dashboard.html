@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questify | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+    <header class="navbar">
+
+        <div class="brand">⚔️ Questify</div>
+
+        <div class="nav-user">
+            <span id="navUsername">Adventurer</span>
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+        </div>
+
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+
+            <p class="eyebrow">YOUR PERSONAL ADVENTURE</p>
+
+            <h1>Welcome, <span id="username">Adventurer</span>!</h1>
+
+            <p>Complete quests. Earn XP. Level up your life.</p>
+
+        </section>
+
+        <!-- PLAYER PROFILE -->
+
+        <section class="profile-card">
+
+            <div class="profile-top">
+
+                <div class="player-avatar">🛡️</div>
+
+                <div class="player-info">
+                    <h2>Level <span id="level">1</span></h2>
+                    <p id="playerEmail"></p>
+                </div>
+
+                <div class="xp-display">
+                    <span id="totalXp">0</span> XP
+                </div>
+
+            </div>
+
+            <div class="progress-track">
+                <div id="xpProgress" class="progress-fill"></div>
+            </div>
+
+            <p id="xpText" class="xp-text">
+                0 / 100 XP
+            </p>
+
+        </section>
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon">📋</div>
+                <p>Total Quests</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">⏳</div>
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+
+        </section>
+
+        <!-- CREATE QUEST -->
+
+        <section class="quest-form-card">
+
+            <h2>✨ Create New Quest</h2>
+
+            <form id="taskForm">
+
+                <label for="taskTitle">Quest Title</label>
+
+                <input type="text" id="taskTitle"
+                       placeholder="What do you want to achieve?"
+                       required>
+
+                <label for="taskDescription">Description</label>
+
+                <textarea id="taskDescription"
+                          placeholder="Describe your quest..."
+                          rows="3"></textarea>
+
+                <button type="submit" class="primary-btn">
+                    + Add Quest
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- QUEST LIST -->
+
+        <section class="quest-section">
+
+            <div class="section-heading">
+                <h2>⚔️ My Quests</h2>
+
+                <select id="taskFilter">
+                    <option value="all">All Quests</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <p id="dashboardMessage" role="status"></p>
+
+            <div id="taskList" class="task-list"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Questify — Turn your tasks into adventures.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
